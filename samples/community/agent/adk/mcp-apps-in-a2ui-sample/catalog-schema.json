@@ -1,0 +1,23 @@
+{
+  "components": {
+    "McpApp": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "resourceUri": {
+          "type": "string"
+        },
+        "htmlContent": {
+          "type": "string"
+        },
+        "allowedTools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": ["resourceUri", "htmlContent"]
+    }
+  }
+}
